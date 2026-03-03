@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Holi 2026 💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Gulal Background -->
+  <canvas id="bgCanvas" class="bgCanvas"></canvas>
+
+  <main class="page">
+    <div class="card glass neon-glow" id="mainCard" role="region" aria-label="Holi card">
+      
+      <!-- 🌸 Gradient + Emoji Fix -->
+      <h2 class="year">
+        <span class="emoji">✨</span>
+        <span class="text">2026</span>
+        <span class="emoji">✨</span>
+      </h2>
+
+      <h1 class="title">
+        <span class="emoji">🌈</span>
+        <span class="text">Happy Holi</span>
+        <span class="emoji">💗</span>
+      </h1>
+
+      <div class="quote-box" aria-live="polite">
+        <p id="quoteText" class="quote">💜 Dosti ke rang, pyaar ke sang — Happy Holi!</p>
+      </div>
+
+      <div class="btn-row">
+        <button class="neon-btn" id="audioBtn" type="button">🎵 Play Music</button>
+        <button class="neon-btn" id="openVideo" type="button" data-href="video.html#autoplay">🎥 Video</button>
+      </div>
+
+      <div class="wish-center">
+        <button class="neon-btn" id="openWish" type="button" data-href="wish.html">💌 Wish Me</button>
+      </div>
+
+      <footer class="footer">
+        — From <span class="highlight">Shubh</span> 💖 |
+        <a class="footer-link" href="https://www.instagram.com/shubhstripathi?igsh=MWFzNDJ3dHdocm83cQ==" target="_blank" rel="noreferrer">Instagram</a> |
+        <a class="footer-link" href="https://it-shubh.github.io/portfolioo/" target="_blank" rel="noreferrer">Portfolio</a>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Music -->
+  <audio id="bgAudio" loop src="audio.mp4" preload="none" aria-hidden="true"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wish Me 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bgCanvas" class="bgCanvas"></canvas>
+
+  <button class="back-btn" id="backBtnWish" aria-label="Back">⬅ Back</button>
+
+  <main class="page">
+    <div class="card glass form-card" id="formCard" role="form" aria-label="Wish form">
+      <h2 class="form-title">💗 Send Your Holi Wish 💗</h2>
+
+      <!-- 💌 Formspree Integration -->
+      <form id="wishForm" class="wish-form" action="https://formspree.io/f/xbdaezeq" method="POST">
+        
+        <label>
+          Name <span class="req">*</span>
+          <input type="text" name="name" required placeholder="Your Name" />
+        </label>
+
+        <label>
+          Email <span class="optional">(optional)</span>
+          <input type="email" name="email" placeholder="you@example.com" />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="5" required placeholder="Your colorful Holi message..."></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="neon-btn">Submit</button>
+          <button type="reset" class="neon-btn muted" id="clearBtn">Clear</button>
+        </div>
+
+        <hr />
+
+        <p class="alt-text">
+          💬 You can also wish here by sending image or video 💬
+        </p>
+
+        <div class="social-links">
+          <a class="glow-link insta" href="https://www.instagram.com/shubhstripathi?igsh=MWFzNDJ3dHdocm83cQ==" target="_blank" rel="noreferrer">📸 Instagram</a>
+          <a class="glow-link whats" href="https://wa.me/+919517459247" target="_blank" rel="noreferrer">💬 WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

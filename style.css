@@ -1,0 +1,244 @@
+:root {
+  --pink: #ff66cc;
+  --blue: #33ccff;
+  --dark-bg: radial-gradient(circle at center, #080019 0%, #020010 100%);
+  --card-w: 520px;
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto;
+  background: var(--dark-bg);
+  color: #fff;
+  overflow-y: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bgCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.page {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* 💎 Card */
+.card {
+  width: min(92%, var(--card-w));
+  background: rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 30px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 8px 40px rgba(51,204,255,0.12);
+  transition: transform 0.36s cubic-bezier(.2,.9,.3,1), box-shadow .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 60px rgba(51,204,255,0.28);
+}
+
+.neon-glow {
+  box-shadow: 0 8px 40px rgba(51,204,255,0.18), 0 0 40px rgba(51,204,255,0.08);
+}
+
+/* ✨ Headings with Emoji Fix */
+.year, .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.year {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.title {
+  font-size: 30px;
+  margin: 6px 0 18px;
+  font-weight: 700;
+}
+
+/* Emojis stay colored */
+.year .emoji, .title .emoji {
+  display: inline-block;
+  color: #fff;
+}
+
+/* Gradient only for text */
+.year .text, .title .text {
+  background: linear-gradient(90deg, var(--pink), var(--blue));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 💬 Quote box */
+.quote-box {
+  height: 92px;
+  margin: 14px auto;
+  background: rgba(0,0,0,0.2);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border: 1px solid rgba(255,255,255,0.04);
+  box-shadow: inset 0 2px 12px rgba(255,255,255,0.02);
+}
+
+.quote {
+  font-size: 16px;
+  line-height: 1.4;
+  transition: opacity .35s;
+}
+
+/* 🎵 Buttons (Equal Size) */
+.btn-row, .form-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.neon-btn {
+  flex: 1 1 140px;
+  max-width: 160px;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: linear-gradient(90deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 25px rgba(51,204,255,0.2);
+}
+
+.neon-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 35px rgba(51,204,255,0.6);
+  background: rgba(51,204,255,0.15);
+}
+
+.wish-center {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Footer */
+.footer {
+  margin-top: 20px;
+  color: #ffd6ff;
+  font-size: 14px;
+}
+
+.footer-link {
+  color: #66d9ff;
+  text-decoration: none;
+  margin-left: 6px;
+}
+.footer-link:hover { text-decoration: underline; }
+.highlight { color: var(--pink); }
+
+/* Form card */
+.form-card {
+  max-height: min(76vh, 760px);
+  overflow: auto;
+  padding: 28px;
+}
+.wish-form { display: block; width: 100%; }
+.wish-form label { display: block; margin-top: 10px; text-align: left; font-size: 15px; }
+.wish-form input, .wish-form textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+  resize: vertical;
+  font-size: 15px;
+}
+
+/* Social links */
+.social-links {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+  padding-bottom: 8px;
+}
+.glow-link {
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  display: inline-block;
+}
+.insta { background: linear-gradient(90deg,#ff66cc,#ff3385); }
+.whats { background: linear-gradient(90deg,#25d366,#1ebea5); }
+
+/* Back button */
+.back-btn {
+  position: fixed;
+  left: 14px;
+  top: 14px;
+  z-index: 5;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 0 15px rgba(51,204,255,0.4);
+}
+
+/* 📱 Responsive */
+@media (max-width: 720px) {
+  .year { font-size: 48px; }
+  .title { font-size: 24px; }
+  .quote-box { height: 84px; }
+  .card { padding: 22px; width: min(94%, 420px); }
+}
+
+@media (max-width: 480px) {
+  .neon-btn {
+    flex: 1 1 120px;
+    max-width: 130px;
+    padding: 10px 0;
+    font-size: 14px;
+  }
+}

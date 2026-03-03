@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Holi Video 🎥</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bgCanvas" class="bgCanvas"></canvas>
+
+  <button class="back-btn" id="backBtnVideo" aria-label="Back">⬅ Back</button>
+
+  <main class="page">
+    <div class="card glass neon-glow video-card" id="videoCard">
+      <h2 class="title">💜 Enjoy the Holi Vibes 💜</h2>
+
+      <!-- poster image optional; use preview image if you have -->
+      <video id="holiVideo" controls preload="metadata" width="100%" playsinline webkit-playsinline>
+        <source src="video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
